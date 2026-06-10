@@ -1,0 +1,6 @@
+{
+  "name": "Taiwan Stock Technical Analysis Dashboard",
+  "description": "Provides technical analysis charts, moving averages, historical price data and news for Taiwan stocks with FinMind API",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
